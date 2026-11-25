@@ -13,6 +13,9 @@ All downloaded 3D model and audio packs below are released under the **CC0 1.0 U
 | **Nature Kit** | Kenney | https://kenney.nl/assets/nature-kit | CC0 1.0 Universal (Public Domain) | 25 Nov 2026 | 329 `.fbx`, 329 `.glb`, 329 `.obj` | Stylised low-poly trees, rocks, bushes, and flowers populating the Main Menu stage and Split Earth Hub |
 | **City Kit (Commercial)** | Kenney | https://kenney.nl/assets/city-kit-commercial | CC0 1.0 Universal (Public Domain) | 25 Nov 2026 | 41 `.fbx`, 41 `.glb`, 41 `.obj` | Low-poly doorways, shopfronts, signs, and awnings for the glowing Dream Doors placed around the Earth Hub |
 
+| **Universal Base Characters** | Quaternius | https://quaternius.itch.io/universal-base-characters | CC0 1.0 Universal (Public Domain) | 25 Nov 2026 | 26 `.fbx`, 18 `.gltf` (Imported `SK_Quat_Male_FBX`, `SK_Quat_Female_FBX`, & 5 hairstyles into `/Game/Assets/CC0/Quaternius/`) | Geometric low-poly human player builds (`Style A` / `Style B`) and swappable hairstyles (`Parted`, `Buns`, `Long`, `Buzz`) |
+| **Headphones** | CreativeTrio (Poly Pizza) | https://poly.pizza/m/PSsWSIAYIL | CC0 1.0 Universal (Public Domain) | 25 Nov 2026 | 1 `.glb` (Imported `SM_Acc_Headphones` into `/Game/Assets/CC0/Accessories/`) | Wearable CC0 headphones accessory in the Character Creator |
+
 ## CC0 Sound Effects & Music
 
 | Asset / Pack Name | Author | Official URL | Licence | Downloaded | Imported UE 5.9 Assets (`/Game/Audio/`) | Use in *Between the Lines / Half* |
