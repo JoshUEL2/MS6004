@@ -1,0 +1,26 @@
+# Unreal Engine 5 Build & Cache Folders
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+.idea/
+
+# Visual Studio / Rider Solution Files
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+.vsconfig
+
+# Raw External Source Archives & Downloads (Imported assets live in Content/)
+ExternalAssets_CC0/
+
+# Logs & Temp Files
+*.log
+*.tmp
+*.bak

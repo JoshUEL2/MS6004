@@ -1,0 +1,11 @@
+*.uasset binary
+*.umap binary
+*.fbx binary
+*.glb binary
+*.gltf binary
+*.png binary
+*.tga binary
+*.jpg binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
