@@ -1,0 +1,35 @@
+# Changelog (`MS6004-Half`)
+
+All notable Blueprint, shader, audio, and environment updates for *Between the Lines / Half* in Unreal Engine 5.9 are recorded below.
+
+## [0.4.0] - 2026-11-28
+### Added
+- **Gender & Name Character Creator Selectors**:
+  - Downloaded and imported CC0 Quaternius `AnimatedWoman.glb` (`Casual_Body`, `Casual_Head`, `Casual_Legs`, `Casual_Feet`, `Walk`, and `Idle_Neutral` clips) into `/Game/Assets/CC0/Quaternius/Modular/Woman/`, sharing dynamic `M_QuatMod_Skin` skin-tone customisation and geometric Afro (`SM_QuatMod_Afro`) support alongside `BusinessMan`.
+  - Added `PlayerGender`, `PlayerName`, `SetPlayerGender`, `SetPlayerName`, and `FormatNarrativeText` (`{NAME}` template substitution) to `GI_DreamGameInstance`.
+  - Updated `WBP_CharacterCreator`, `PC_MainMenu`, and `BP_CharPreview` with `ET_PlayerName` text input and `MALE` / `FEMALE` selector buttons, wired dynamically into `WBP_CaptionHUD` zone captions and `BP_DreamDoor` overlap prompts.
+- **Dynamic Day / Sunset / Night / Sunrise Skybox & Ambience**:
+  - Created inverted UV sphere `/Game/Assets/Earth/SM_GlobeSkybox/StaticMeshes/SM_GlobeSkybox` (`4500 cm` radius, zero collisions), equirectangular starfield/crescent-moon texture `/Game/Shaders/T_NightStars`, and unlit material `/Game/Shaders/M_GlobeSkybox` driven by `SunHeight` and `TwilightFactor` in `/Game/Shaders/MPC_GlobeWorld`.
+  - Downloaded and imported CC0 night cricket ambience (`/Game/Audio/Ambience/SW_Amb_NightCrickets` by `syncopika`) and daytime birdsong ambience (`/Game/Audio/Ambience/SW_Amb_DayBirds` by `Thimras`), crossfading dynamically on `BP_DreamPlayer` Tick as the player crosses between dark and light hemispheres.
+
+### Changed
+- **Fixed Curved World Shader Pin (`CurvedWPO`)**:
+  - Corrected `MP_WORLD_POSITION_OFFSET` material connections across `M_SplitEarth`, `M_CurvedHubBuilding`, and `M_CurvedDoorGlow` to wire `MF_CurvedWorld` output pin `'CurvedWPO'`.
+  - Disabled Nanite on Nature Kit props (`SM_Tree_Oak`, `SM_Tree_Cone`, `SM_Tree_Default`, `SM_Rock_SmallA`) and assigned full material slots so all props bend smoothly with the globe horizon without floating artifacts.
+- **Smaller 30-Second Globe Hub (`7200 x 7200 cm`) with Only 4 Buildings**:
+  - Tuned `BP_DreamPlayer` walk speed to `240.0 cm/s` (`30.0 s` full circumference loop), matched `Walk` animation play rates (`1.92x` Male, `2.40x` Female scaled cleanly by velocity), and ensured immediate `Idle_Neutral` playback when stationary.
+  - Rebuilt `SM_EarthGround` as an `80x80` high-density ground mesh (`6,561` vertices) snapping beneath the player over an invisible solid `Hub_WalkFloor` collider, paired with `M_SplitEarth` (`Day`, `Night`, and a crisp copper-amber transition seam along `X = 0` and `X = +-3600`).
+  - Placed strictly the four enterable buildings (`SM_Hub_Pub` at Sunset, `SM_Hub_House` at Daytime, `SM_Hub_School` at Midnight Night, and `SM_Hub_Stage` at Sunrise) using nearest-image coordinate wrapping with zero cloned duplicate buildings.
+
+## [0.3.0] - 2026-11-26
+### Added
+- Built seamless curved Animal Crossing globe hub (`/Game/Maps/L_GlobeHub`) with four CC0 buildings (`SM_Hub_Pub`, `SM_Hub_House`, `SM_Hub_School`, `SM_Hub_Stage`), cobblestone paths (`SM_Hub_PathStone`), flanking lanterns (`SM_Hub_Lantern`), trees, shrubs, rocks, and warm doorway lighting on `BP_DreamDoor`.
+
+## [0.2.0] - 2026-11-26
+### Added
+- Replaced prototype block avatar with Quaternius `BusinessMan.glb` (CC0 1.0), dynamic `M_QuatMod_Skin`, and flat-faceted `SM_QuatMod_Afro`.
+- Built cosy architectural mirror dressing room in `/Game/Maps/L_MainMenu` (`WBP_MainMenu`, `WBP_CharacterCreator`, `BP_CharPreview`).
+
+## [0.1.0] - 2026-11-25
+### Added
+- Initial UE 5.9 `ms6004` project scaffolding, CC0 Kenney/OpenGameArt asset pipeline, binary `ST_AvatarConfig` validation sliders, Enhanced Input character controller, and `ASSET_CREDITS.md` documentation.
