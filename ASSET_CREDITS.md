@@ -21,6 +21,7 @@ All external 3D models, audio tracks, and sound effects imported into *Between t
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Interface Sounds** | Kenney | https://kenney.nl/assets/interface-sounds | CC0 1.0 Universal (Public Domain) | Selected `.ogg` UI cues (`back_001`, `confirmation_002`, `error_004`, `select_002`, `tick_001`) | `/Game/Audio/SFX/` (`SW_UI_Hover`, `SW_UI_Select`, `SW_UI_Error`, `SW_UI_Confirm`) | Character Creator swatch hover/select ticks, confirmation chime, and Missing Slider midpoint error buzz |
 | **UI Audio** | Kenney | https://kenney.nl/assets/ui-audio | CC0 1.0 Universal (Public Domain) | `click1.ogg` | `/Game/Audio/SFX/SW_UI_Click` | Menu button click feedback |
+| **Kenney Fonts** (`kenvector_future.ttf`) | Kenney | https://opengameart.org/content/kenney-fonts | CC0 1.0 Universal (Public Domain) | `kenvector_future.ttf` | `/Game/UI/Fonts/F_KenneyFuture` | Stylised CC0 UI font used across `WBP_CaptionHUD` captions, control hints, and `[E]` doorway entry prompts |
 | **First Light Particles - CC0 Atmospheric Piano/Ambient Track** | Yoiyami | https://opengameart.org/content/first-light-particles-%E2%80%93-cc0-atmospheric-pianoambient-track | CC0 1.0 Universal (Public Domain) | `first_light_particles.wav` | `/Game/Audio/Music/SW_Music_MenuDream` | Looping ambient piano soundtrack on `L_MainMenu` and the Character Creator |
 | **Sunset Walk / Ambient / Quiet / Sweet / Loop** | KiluaBoy | https://opengameart.org/content/sunset-walk-ambient-quiet-sweet-loop | CC0 1.0 Universal (Public Domain) | `sunset_walk_loop.wav` | `/Game/Audio/Music/SW_Music_GlobeHub` | Looping ambient soundtrack on `L_GlobeHub` |
 | **Cricket sounds** | syncopika | https://opengameart.org/content/cricket-sounds | CC0 1.0 Universal (Public Domain) | `cricketsounds090613.wav` | `/Game/Audio/Ambience/SW_Amb_NightCrickets` | Phase-reactive nighttime cricket chorus fading in across the dark hemisphere of `L_GlobeHub` |
@@ -30,7 +31,7 @@ All external 3D models, audio tracks, and sound effects imported into *Between t
 
 All gameplay Blueprints, UI widgets, custom shaders, procedural geometry, and room architecture below are original project work created specifically for *Between the Lines / Half*:
 
-- **Maps**: `/Game/Maps/L_MainMenu`, `/Game/Maps/L_GlobeHub`
+- **Maps**: `/Game/Maps/L_MainMenu`, `/Game/Maps/L_GlobeHub`, `/Game/Maps/L_Room_Pub`, `/Game/Maps/L_Room_HouseParty`, `/Game/Maps/L_Room_Classroom`, `/Game/Maps/L_Room_Autograph`
 - **Core Blueprints, Data & Input**: `/Game/Core/` (`GI_DreamGameInstance`, `GM_MainMenu`, `GM_DreamHub`, `PC_MainMenu`, `BP_DreamPlayer`, `BP_CharPreview`, `BP_DreamDoor`, `BP_HubInstancer`, `ST_AvatarConfig`, `Input/IA_Move`, `Input/IA_Look`, `Input/IA_Interact`, `Input/IMC_DreamHub`)
 - **UI Widgets**: `/Game/UI/` (`WBP_MainMenu`, `WBP_CharacterCreator`, `WBP_CaptionHUD`)
 - **Original Procedural Meshes & Textures**: `/Game/Assets/Earth/` (`SM_EarthGround`, `SM_GlobeSkybox`, `SM_Hub_Lantern`, `SM_Hub_PathStone`), `/Game/Assets/Hair/SM_QuatMod_Afro`, `/Game/Assets/Studio/Room/` (`SM_Room_Floor`, `SM_Room_Walls`, `SM_Room_Trim`, `SM_Room_MirrorFrame`, `SM_Room_MirrorPane`, `SM_Room_Rug`), `/Game/Shaders/T_NightStars`

@@ -2,6 +2,14 @@
 
 All notable Blueprint, shader, audio, and environment updates for *Between the Lines / Half* in Unreal Engine 5.9 are recorded below.
 
+## [0.6.0] - 2026-11-29
+### Added & Changed
+- **GDD Night/Day Globe Alignment & Connecting Paths (`L_GlobeHub`)**:
+  - Repositioned the 4 GDD dream landmarks to match their exact GDD hemisphere assignments: **The Local Pub** (`SM_Hub_Pub`, `X = -850`), **The House Party** (`SM_Hub_House`, `X = -1950`), and **The Autograph Line** (`SM_Hub_Stage`, `X = -3050`) on the **Night** side (`X < 0`), and **The Essay Stamp / Classroom** (`SM_Hub_School`, `X = +1800`) on the **Day** side (`X > 0`), all curving via `MF_CurvedWorld` (`MPC_GlobeWorld` `CurvedWPO`) and linked by continuous `SM_Hub_PathStone` cobblestone paths.
+- **CC0 Stylised UI Font, `[E]` Door Prompts & Base Room Levels**:
+  - Imported CC0 1.0 `kenvector_future.ttf` (`Kenney Fonts`) into `/Game/UI/Fonts/F_KenneyFuture` and applied it to `WBP_CaptionHUD` (`Txt_Caption`, `Txt_ControlHint`, and `DoorPromptBanner` / `Txt_DoorPrompt`).
+  - Wired `BP_DreamDoor` overlap events and `BP_DreamPlayer` `IA_Interact` (`E` key) to display `[E] PRESS E TO ENTER ...` and call `OpenLevel` into the 4 newly created base room levels: `/Game/Maps/L_Room_Pub`, `/Game/Maps/L_Room_HouseParty`, `/Game/Maps/L_Room_Classroom`, and `/Game/Maps/L_Room_Autograph` (with `CurvatureStrength` automatically flattened to `0.0` inside interiors).
+
 ## [0.5.0] - 2026-11-29
 ### Verified & Changed
 - **Full CC0 1.0 Licence Verification & Direct Referencing**:
