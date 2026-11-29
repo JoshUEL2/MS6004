@@ -2,6 +2,13 @@
 
 All notable Blueprint, shader, audio, and environment updates for *Between the Lines / Half* in Unreal Engine 5.9 are recorded below.
 
+## [0.5.0] - 2026-11-29
+### Verified & Changed
+- **Full CC0 1.0 Licence Verification & Direct Referencing**:
+  - Verified live via official Poly Pizza, Kenney, and OpenGameArt pages and pack `License.txt` files that 100% of external 3D models, audio tracks, and UI sound effects imported into the project are released under **CC0 1.0 Universal (Public Domain Dedication)**.
+  - Updated `ASSET_CREDITS.md` and `Asset_References_and_Credits.docx` with direct official URLs, verified creator names (`Quaternius`, `iPoly3D`, `Kenney`, `Yoiyami`, `KiluaBoy`, `syncopika`, `Thimras`), source filenames, exact Unreal Engine `/Game/...` asset paths, and a dedicated catalogue of student-authored original assets.
+  - Removed obsolete prototype packs (`blocky-characters`, `mini-characters-1`, `fantasy-town-kit`, `food-kit`, `poly-pizza-cc0`, `quaternius-universal-animations`, `quaternius-universal-base-characters`, and unused GLBs) from `ExternalAssets_CC0/` and detached legacy `SK_Player_BlockyA` / `SM_Hair_Straight` struct defaults from `ST_AvatarConfig`.
+
 ## [0.4.0] - 2026-11-28
 ### Added
 - **Gender & Name Character Creator Selectors**:
