@@ -2,6 +2,13 @@
 
 All notable Blueprint, shader, audio, and environment updates for *Between the Lines / Half* in Unreal Engine 5.9 are recorded below.
 
+## [0.7.0] - 2026-12-03
+### Changed
+- **Option 1 Character Creator (Always-Mixed Avatar + Forced Binary Ethnicity Form)**:
+  - Updated `BP_CharPreview.ApplyPreviewConfig` and `BP_DreamPlayer.ApplyAvatarAppearance` so both Male (`BusinessMan`) and Female (`AnimatedWoman`) avatars consistently keep the warm mixed-race skin tone (`M_QuatMod_Skin`) and flat-faceted geometric Afro (`SM_QuatMod_Afro`) across the Character Creator and dream hub.
+  - Updated `WBP_CharacterCreator` from literal Skin/Hair toggles to a forced binary Ethnicity classification (`WHITE` / `BLACK` buttons, snapping midpoint slider error `"BINARY CLASSIFICATION ONLY - NO MIDPOINT"`, collapsed obsolete hair controls, and `"CLOSE ENOUGH ->"` button).
+  - Wrapped `/Game/UI/Fonts/F_KenneyFuture` (`FontFace`) inside a runtime `UFont` asset `/Game/UI/Fonts/Font_KenneyFuture` and applied it cleanly across `WBP_CharacterCreator` and `WBP_CaptionHUD`.
+
 ## [0.6.0] - 2026-11-29
 ### Added & Changed
 - **GDD Night/Day Globe Alignment & Connecting Paths (`L_GlobeHub`)**:
