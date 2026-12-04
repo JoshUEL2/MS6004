@@ -2,6 +2,17 @@
 
 All notable Blueprint, shader, audio, and environment updates for *Between the Lines / Half* in Unreal Engine 5.9 are recorded below.
 
+## [0.9.0] - 2026-12-04
+### Changed & Fixed
+- **Camera Pitch Limits, Gentler Curvature & Zero Pop-In (`BP_DreamPlayer` & `L_GlobeHub`)**:
+  - Eased `CurvatureStrength` on `MPC_GlobeWorld` and `L_GlobeHub` from `0.00038` to `0.00026` for a smoother horizon curve.
+  - Tuned `BP_DreamPlayer.CameraBoom` (`TargetArmLength = 395.0`, `SocketOffset.Z = 52.0`, `bDoCollisionTest = False`) and clamped `PlayerCameraManager` vertical pitch (`ViewPitchMin = -36.0`, `ViewPitchMax = 10.0`) so looking upward frames the character's head/afro cleanly without swinging underneath the ground plane.
+  - Set `BoundsScale = 12.0` on `Hub_EarthGround`, all landmarks, doors, and `BP_HubInstancer` batches, and widened `+-7200` seam-wrap overlaps (`abs(x) > 900`) to eliminate harsh frustum pop-in/out when walking.
+- **British Pub Replacement, Connected Paved Town Roads & Flush Backyard Fences**:
+  - Replaced the pub landmark with CC0 Kenney `City Kit (Commercial)` `building-h.glb` (`SM_Hub_PubBritish`) paired with `MI_PubBritish_Warm` (green canopy awning and warm amber glowing windows).
+  - Connected Night Town and Day Town with a continuous curved suburban paved main road (`SM_Road_Short` tiled every `200 cm`) plus garden path spurs (`SM_Path_Short`) to every landmark and neighbour house.
+  - Corrected `SM_Fence_3x3` and `SM_Fence_2x3` open-face orientations (`0 deg` North / `180 deg` South) so backyards sit flush against the rear walls of House Party, Sunday Family Lunch, the Daytime Courtyard, and town houses.
+
 ## [0.8.0] - 2026-12-04
 ### Added & Changed
 - **2 Night / 2 Day Towns, Updated Room Meshes & Backyards (`L_GlobeHub`)**:
