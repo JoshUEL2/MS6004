@@ -2,6 +2,14 @@
 
 All notable Blueprint, shader, audio, and environment updates for *Between the Lines / Half* in Unreal Engine 5.9 are recorded below.
 
+## [0.10.0] - 2026-12-04
+### Added & Changed
+- **Flat Editor Viewport Shader + Runtime Curvature (`MPC_GlobeWorld` & `BP_DreamPlayer`)**:
+  - Set `MPC_GlobeWorld` default `CurvatureStrength = 0.0` so the Unreal Editor viewport renders `L_GlobeHub` completely flat for comfortable map editing, while `BP_DreamPlayer.ReceiveBeginPlay` sets `0.00026` at runtime inside `L_GlobeHub` and `0.0` inside interior rooms.
+- **Playable Level 1: *The Local Pub* (`/Game/Maps/L_Room_Pub`)**:
+  - Imported 12 CC0 Kenney `furniture-kit` meshes into `/Game/Assets/CC0/PubProps/` and built a warm, dark-timber British pub interior with burgundy-and-gold diamond carpet, oak wainscoting, dado rails, ceiling beams, amber street windows, long mahogany-and-brass bar counter with stools and shelves, corner booth with oxblood sofa, framed World Map wall canvas (`T_Pub_WorldMap`), centre lounge tables, bookcase, warm amber point lights, `SW_Pub_WarmAmbience` loop, `Pub_ExitDoor` back to `L_GlobeHub`, and 6 animated Quaternius pub NPCs (`BP_PubNPC_Man`, `BP_PubNPC_Woman`: bartender waving behind the bar, Regular waving at the corner booth, and 4 bar/lounge patrons).
+  - Implemented the interactive **"Where Are You Really From?"** corner booth minigame via `BP_PubBoothTrigger`, `WBP_PubMapUI`, `BP_DreamPlayer.OpenPubBoothMap`, and `BP_DreamPlayer.HandlePubMapRegion` with procedural gibberish voice (`SW_Pub_SpeechBlabber`), personalised `{NAME}` Regular dialogue, escalating pushback when clicking `UK`, compromise red pushpin + thread reveal on other regions (`Caribbean`, `W. Africa`, `Europe`, `N. America`), and a `[FINISH PINT ->]` return trigger.
+
 ## [0.9.0] - 2026-12-04
 ### Changed & Fixed
 - **Camera Pitch Limits, Gentler Curvature & Zero Pop-In (`BP_DreamPlayer` & `L_GlobeHub`)**:
