@@ -2,6 +2,16 @@
 
 All notable Blueprint, shader, audio, and environment updates for *Between the Lines / Half* in Unreal Engine 5.9 are recorded below.
 
+## [0.11.0] - 2026-12-04
+### Changed
+- **Explorable Four-Quadrant Globe Hub, Reverted Pub Tavern & Connected Cobblestone Paths (`L_GlobeHub`)**:
+  - Replaced the linear East/West main road strip with a full 2D-wrapped (`7200 x 7200 cm` in both `X` and `Y`) explorable globe dividing the 4 major settings across all 4 quadrants:
+    - **Night SW (`(-1450, -1650)`)**: Reverted `HubBuilding_Pub` to Quaternius CC0 `SM_Hub_Pub` (`Pub_Tavern`) tucked into a secluded woodland clearing with garden benches, flanking lanterns, and a ring of pines and oaks.
+    - **Night NW (`(-2150, +1650)`)**: **The House Party** (`building-type-q`, disco windows) set inside an 8-house Moonlit Village cluster with a local village street, flush fenced backyards, and cobblestone porch stepping stones.
+    - **Day NE (`(+1550, +1750)`)**: **Sunday Family Lunch** (`building-type-t`) set inside an 8-house Sunlit Neighbourhood cul-de-sac cluster with flush fenced backyards and cobblestone porch stepping stones.
+    - **Day SE (`(+2150, -1550)`)**: **Daytime Courtyard** (`Courtyard_Arch`) set inside a park promenade with courtyard fencing, seating benches, and shade oak.
+  - Built an interconnected network of 310 winding `SM_Hub_PathStone` cobblestones radiating out from the central **Twilight Crossroads** plaza `(0, 0)` across all 4 settings, 4 scenic stone parks (West Moonlit Park, East Sunlit Park, North Twilight Park, South Twilight Glade), intentional open meadows, and 187 full-globe scattered trees + 51 boulders with zero road/stone Z-fighting.
+
 ## [0.10.0] - 2026-12-04
 ### Added & Changed
 - **Flat Editor Viewport Shader + Runtime Curvature (`MPC_GlobeWorld` & `BP_DreamPlayer`)**:
