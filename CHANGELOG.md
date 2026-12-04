@@ -2,6 +2,12 @@
 
 All notable Blueprint, shader, audio, and environment updates for *Between the Lines / Half* in Unreal Engine 5.9 are recorded below.
 
+## [0.12.0] - 2026-12-04
+### Changed
+- **CC0 Equirectangular World Map & Accurate Regional Pins (`T_Pub_WorldMap` & `WBP_PubMapUI`)**:
+  - Upgraded `/Game/Assets/Pub/T_Pub_WorldMap` from procedural landmass polygons to the CC0 1.0 Natural Earth `BlankMap-Equirectangular` coastline base from Wikimedia Commons, styled for the pub interior with regional & oceanic labels (`NORTH AMERICA`, `SOUTH AMERICA`, `UK`, `EUROPE`, `CARIBBEAN`, `WEST AFRICA`, `EAST AFRICA`, `SOUTHERN AFRICA`, `MIDDLE EAST`, `SOUTH ASIA`, `EAST ASIA`, `OCEANIA`, `PACIFIC OCEAN`, `ATLANTIC OCEAN`, `INDIAN OCEAN`).
+  - Realigned all 5 interactive buttons, red pushpins, and connecting thread overlays (`String_Atlantic`, `String_Africa`) in `WBP_PubMapUI` to matching equirectangular coordinates.
+
 ## [0.11.0] - 2026-12-04
 ### Changed
 - **Explorable Four-Quadrant Globe Hub, Reverted Pub Tavern & Connected Cobblestone Paths (`L_GlobeHub`)**:
