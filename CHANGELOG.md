@@ -2,6 +2,15 @@
 
 All notable Blueprint, shader, audio, and environment updates for *Between the Lines / Half* in Unreal Engine 5.9 are recorded below.
 
+## [0.8.0] - 2026-12-04
+### Added & Changed
+- **2 Night / 2 Day Towns, Updated Room Meshes & Backyards (`L_GlobeHub`)**:
+  - Updated hub landmarks to match the revised 2 Night / 2 Day structure: **The Local Pub** (`SM_Hub_Pub`, Night `X = -900`), **The House Party** (`building-type-q` 2-storey modern student house, Night `X = -2250`, fenced backyard + glowing disco windows), **Sunday Family Lunch** (`building-type-t` 2-storey family home, Day `X = +1150`, fenced backyard + bench), and **Daytime Courtyard** (`Courtyard_Arch` CC0 Quaternius stone arch, Day `X = +2550`, fenced open-air garden courtyard + benches + shade tree).
+  - Built `/Game/Shaders/M_CurvedSuburbanTown` with `MF_CurvedWorld` curvature, linear blue-glass masking, warm amber window glow (`MI_Town_NightWarm`), and time-animated per-window multicoloured disco lighting (`MI_HouseParty_Disco`).
+  - Added two curved residential neighbour towns (6 Night houses with warm glowing windows + fences, 6 Day houses + fences) connected by continuous `SM_Hub_PathStone` paths.
+  - Created base starter levels `/Game/Maps/L_Room_FamilyLunch` and `/Game/Maps/L_Room_Courtyard` wired to `Hub_Door_Room_FamilyLunch` and `Hub_Door_Room_Courtyard`.
+  - Fixed `WBP_CaptionHUD` font reference to `/Game/UI/Fonts/Font_KenneyFuture` and assigned curved `M_StylisedBase` instances (`MI_Nature_*`) to all Nature Kit trees and rocks so zero props float above the curved horizon.
+
 ## [0.7.0] - 2026-12-03
 ### Changed
 - **Option 1 Character Creator (Always-Mixed Avatar + Forced Binary Ethnicity Form)**:
