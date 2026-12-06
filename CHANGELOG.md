@@ -2,6 +2,13 @@
 
 All notable Blueprint, shader, audio, and environment updates for *Between the Lines / Half* in Unreal Engine 5.9 are recorded below.
 
+## [0.16.0] - 2026-12-06
+### Added
+- **Playable Level 4: *The Sunlit Courtyard* (`/Game/Maps/L_Room_Courtyard`)**:
+  - Imported 18 CC0 1.0 Kenney `Nature Kit` botanical/garden props (`bridge_stoneRound`, `flower_purpleA/B`, `flower_redA`, `flower_yellowA/C`, `lily_large/small`, `plant_bushDetailed/Large/Small`, `plant_flatTall`, `grass_large`, `path_stone`, `path_stoneCircle`, `rock_largeA/B`, `fence_simpleLow`) plus 2 Kenney `Furniture Kit` garden benches (`bench`, `benchCushion`) into `/Game/Assets/CC0/CourtyardProps/` (all Nanite disabled).
+  - Built an expansive open-air sunlit botanical courtyard featuring perimeter Cotswold limestone walls framed by 4 Quaternius `SM_Hub_CourtyardArch` stone archways, sandstone plaza & stepping-stone paths, an octagonal reflecting pond with a sculpted 3-tier fountain, floating lily pads, and curved stone footbridge, a shaded West timber pergola with benches, an East garden cafe terrace with inward-facing chairs and tea/cake service, 4 lush raised corner flowerbeds, perimeter shade trees, garden lanterns, `Courtyard_ExitDoor` back to `L_GlobeHub`, and 8 living visitors (6 seated across the fountain bench, pergola, North bench, and cafe table, plus 2 strolling along stone garden walkways).
+  - Synthesised & imported looping garden fountain & songbird ambience (`SW_Courtyard_GardenAmbience`), and implemented the playable **"Between the Lines"** closing reflection encounter via `BP_CourtyardBenchTrigger`, `WBP_CourtyardReflectionUI` (sleek bottom lower-third card), `BP_DreamPlayer.OpenCourtyardReflection`, and `BP_DreamPlayer.HandleCourtyardAction` with personalised `{NAME}` dialogue, Sense of Self meter, 3 choice responses (`TICK 'OTHER'`, `WRITE IN BOTH`, `REFUSE THE BOX`), and `[STAND UP & BREATHE ->]` completion.
+
 ## [0.15.0] - 2026-12-06
 ### Added & Changed
 - **Seated & Living NPCs, Chair Orientations & Reactive 3D Hair Touching (`L_Room_Pub`, `L_Room_HouseParty`, `L_Room_FamilyLunch`)**:
