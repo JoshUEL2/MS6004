@@ -2,6 +2,15 @@
 
 All notable Blueprint, shader, audio, and environment updates for *Between the Lines / Half* in Unreal Engine 5.9 are recorded below.
 
+## [0.18.0] - 2026-12-06
+### Added & Changed
+- **Coastal Courtyard Upgrade: Docked Sailable Boat & Caribbean Island Market ("The Tourist Price") (`/Game/Maps/L_Room_Courtyard`)**:
+  - Preserved the sunlit botanical courtyard (central fountain, pergola, cafe terrace, flowerbeds, 8 living visitors, and optional `BP_CourtyardBenchTrigger` reflection bench), while opening the North quay wall onto a sunlit turquoise Caribbean bay with a wooden mainland pier and seamless ocean ambience (`SW_Island_SeaAmbience`).
+  - Imported 13 additional CC0 1.0 meshes into `/Game/Assets/CC0/IslandProps/` (4 `nature-kit` palms: `tree_palm`, `tree_palmBend`, `tree_palmDetailedTall`, `tree_palmShort`; plus 9 `food-kit` stall items: `coconut`, `coconut-half`, `pineapple`, `banana`, `orange`, `barrel`, `soda-bottle`, `soda-glass`, `ice-cream-cup`) and created island sea, sand, boat hull, sail, awning, chalkboard, and holiday outfit materials under `/Game/Shaders/Courtyard/`.
+  - Built `/Game/Core/BP_IslandBoat` with gentle idle water bobbing, overlap prompt switching (`[E]  SAIL TO THE ISLAND` / `[E]  SAIL BACK TO COURTYARD`), and smooth 3.2 s bay crossing (`StartSailing`) carrying `BP_DreamPlayer` between the courtyard pier and the tropical island jetty.
+  - Built `/Game/Core/BP_MarketQueueTrigger` and `/Game/UI/WBP_IslandMarketUI` for the **"The Tourist Price"** queue encounter (`BP_DreamPlayer.OpenIslandMarket`, `BP_DreamPlayer.HandleIslandMarketAction`): players join a live 3D queue behind their Black British holiday family (`NPC_Queue_Uncle`, `NPC_Queue_Auntie`, `NPC_Queue_Cousin`) from London, watching the queue inch forward as each relative receives `"LOCAL PRICE: $1"`, before the 3D overhead chalkboard sign (`MarketSign3D`) and UI badge flip to `"TOURIST PRICE: $5"` when `{NAME}` reaches the counter.
+  - Re-targeted `MarkRoomCompleted("Courtyard")` to completion of the Island Tourist Price encounter and updated Q1 Option 5 in the ending survey (`BP_DreamPlayer.HandleEndingAction`) to `"5. THE ISLAND TOURIST PRICE"`.
+
 ## [0.17.0] - 2026-12-06
 ### Added, Changed & Removed
 - **4-Memory Completion Tracker, Ending Reflection Screen & 3-Question Survey (`GI_DreamGameInstance`, `WBP_CaptionHUD`, `WBP_EndingReflectionUI`, `BP_DreamPlayer`)**:
