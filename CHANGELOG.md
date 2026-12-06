@@ -2,6 +2,13 @@
 
 All notable Blueprint, shader, audio, and environment updates for *Between the Lines / Half* in Unreal Engine 5.9 are recorded below.
 
+## [0.14.0] - 2026-12-06
+### Added
+- **Playable Level 3: *Sunday Family Lunch* (`/Game/Maps/L_Room_FamilyLunch`)**:
+  - Imported 20 CC0 1.0 Kenney `Food Kit (2.0)` Sunday roast and cooking models (`turkey`, `meat-cooked`, `meat-ribs`, `pot-stew`, `bowl-soup`, `salad`, `bread`, `corn`, `pepper`, `shaker-pepper`, `pepper-mill`, `plate-dinner`, `plate`, `wine-red`, `wine-white`, `cup-tea`, `pie`, `cake`, `frying-pan`, `knife-block`) into `/Game/Assets/CC0/FamilyProps/SM_Fam_*` (all Nanite disabled).
+  - Built a bright, sunlit family dining and kitchen interior featuring honey-oak and cream tiled flooring, sage-green kitchen cabinetry and serving island (fridge, stove, hood, sink, microwave, coffee maker, toaster, bar stools, pie, cake, teapot), centre banquet dining table with burgundy runner, 8 chairs, full place settings and Sunday feast, sunlit North patio doors, framed family portraits, cosy West family lounge, South entry hallway with open stairs and `Family_ExitDoor` back to `L_GlobeHub`, and 8 animated Black-side family NPCs (`BP_PubNPC_Man`, `BP_PubNPC_Woman` in warm yellow/terracotta/sage/burgundy/ivory outfits with rich dark brown skins and dark hair).
+  - Synthesised & imported looping sunny family-kitchen ambience (`SW_Family_SundayAmbience`), and implemented the playable **"The Table"** Sunday lunch conversation minigame via `BP_FamilyTableTrigger`, `WBP_FamilyLunchUI`, `BP_DreamPlayer.OpenFamilyLunch`, and `BP_DreamPlayer.HandleFamilyAction` with personalised `{NAME}` family teasing, Ease at the Table meter, 3 response choices (`TRY THE PEPPER SAUCE`, `MATCH THEIR ACCENT`, `LAUGH IT OFF`), and `[CLEAR YOUR PLATE ->]` return flow.
+
 ## [0.13.0] - 2026-12-06
 ### Added
 - **Playable Level 2: *The House Party* (`/Game/Maps/L_Room_HouseParty`)**:
