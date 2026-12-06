@@ -2,6 +2,15 @@
 
 All notable Blueprint, shader, audio, and environment updates for *Between the Lines / Half* in Unreal Engine 5.9 are recorded below.
 
+## [0.15.0] - 2026-12-06
+### Added & Changed
+- **Seated & Living NPCs, Chair Orientations & Reactive 3D Hair Touching (`L_Room_Pub`, `L_Room_HouseParty`, `L_Room_FamilyLunch`)**:
+  - Authored 8 looping skeletal animation sequences under `/Game/Assets/CC0/Quaternius/Animations/` (`Anim_Man_SitIdle`, `Anim_Woman_SitIdle`, `Anim_Man_SitTalk`, `Anim_Woman_SitTalk`, `Anim_Man_DanceSway`, `Anim_Woman_DanceSway`, `Anim_Man_ReachHair`, `Anim_Woman_ReachHair`) on the CC0 Quaternius rigs.
+  - Upgraded `BP_PubNPC_Man` and `BP_PubNPC_Woman` with instance-editable `bIsSeated`, `bEnablePatrol`, `PatrolPointA`, `PatrolPointB`, `PatrolSpeed`, `PauseDuration`, `WalkAnim`, a `SetActiveAnim` Blueprint helper, randomised playback offsets/rates so crowds never move in unison, and smooth `RInterpTo` endpoint patrols with `WalkAnim` transitions.
+  - Corrected all backwards dining chairs, lounge armchairs, and sofas in `L_Room_HouseParty` and `L_Room_FamilyLunch` (plus `Pub_Chair_W1` in `L_Room_Pub` while preserving all hand-placed booth layouts) using visual-bounds-preserving rotation around each seat centre.
+  - Seated NPCs naturally across pub bar stools, red corner booths, and South pub tables (`L_Room_Pub`), party lounge sofas, bar stools, and dining table (`L_Room_HouseParty`), and the Sunday roast table and sofa (`L_Room_FamilyLunch`), alongside patrolling hosts behind the bar, island, and kitchen counters.
+  - Upgraded **The Uninvited Touch** (`WBP_PartyTouchUI` & `BP_DreamPlayer`) into a live 3D close-up interaction: `WBP_PartyTouchUI` now docks as a crisp bottom lower-third card, `OpenPartyMinigame` frames the player and tagged guest (`Party_HairGuest`) face-to-face as the guest plays `Anim_Man_ReachHair`, `HandlePartyAction` pushes the guest further into personal space on each choice, and `BP_DreamPlayer.ReceiveTick` animates live `HairSlot` Afro spring bounce.
+
 ## [0.14.0] - 2026-12-06
 ### Added
 - **Playable Level 3: *Sunday Family Lunch* (`/Game/Maps/L_Room_FamilyLunch`)**:
