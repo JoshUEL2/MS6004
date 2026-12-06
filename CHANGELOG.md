@@ -2,6 +2,13 @@
 
 All notable Blueprint, shader, audio, and environment updates for *Between the Lines / Half* in Unreal Engine 5.9 are recorded below.
 
+## [0.13.0] - 2026-12-06
+### Added
+- **Playable Level 2: *The House Party* (`/Game/Maps/L_Room_HouseParty`)**:
+  - Downloaded & imported 14 CC0 1.0 Kenney `Food Kit (2.0)` models (cups, wine glasses, soda cans, pizza boxes, bowls, fries, donuts, plates, ketchup) plus 43 additional CC0 Kenney `Furniture Kit` models into `/Game/Assets/CC0/PartyProps/` (all Nanite disabled).
+  - Built a detailed multi-zone open-plan student house interior featuring an entry hallway (doormat, coat rack, side table, drinks crate, open wooden staircase, `Party_ExitDoor` back to `L_GlobeHub`), West lounge & media wall (indigo feature wall, glowing cyan LED strip, flatscreen TV, stereo speakers, bookcase with books, modern sofas with scatter pillows, glass coffee tables loaded with snacks and drinks), North-West DJ corner (laptop desk, radio, monitor & floor speakers, glowing magenta LED strip, disco lighting), East fitted kitchen & drinks island (fridge, electric stove & hood, sink, microwave, coffee machine, toaster, upper cabinets with warm amber strip, 4 bar stools, stacked pizza boxes and drinks spread), South-East dining nook, moonlit North patio glass doors, and 10 animated party NPCs (`BP_PubNPC_Man`, `BP_PubNPC_Woman` in vibrant party outfits).
+  - Synthesised & imported looping muffled bass house-party ambience (`SW_Party_MuffledBeat`) and vinyl-skip cue (`SW_Party_RecordScratch`), and implemented the playable **"The Uninvited Touch"** boundary minigame via `BP_PartyGuestTrigger`, `WBP_PartyTouchUI`, `BP_DreamPlayer.OpenPartyMinigame`, and `BP_DreamPlayer.HandlePartyAction` with personalised `{NAME}` dialogue, Personal Space meter, 3 response choices (`STEP BACK`, `PLEASE DON'T TOUCH`, `LAUGH IT OFF`), and `[STEP OUTSIDE ->]` completion.
+
 ## [0.12.0] - 2026-12-04
 ### Changed
 - **CC0 Equirectangular World Map & Accurate Regional Pins (`T_Pub_WorldMap` & `WBP_PubMapUI`)**:
