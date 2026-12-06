@@ -2,6 +2,16 @@
 
 All notable Blueprint, shader, audio, and environment updates for *Between the Lines / Half* in Unreal Engine 5.9 are recorded below.
 
+## [0.17.0] - 2026-12-06
+### Added, Changed & Removed
+- **4-Memory Completion Tracker, Ending Reflection Screen & 3-Question Survey (`GI_DreamGameInstance`, `WBP_CaptionHUD`, `WBP_EndingReflectionUI`, `BP_DreamPlayer`)**:
+  - Added a persistent top-right tracker pill (`ProgressBanner` / `Txt_Progress`: `MEMORIES: 0 / 4` through `4 / 4  |  COMPLETE`) inside `WBP_CaptionHUD`, driven by `BP_DreamPlayer.RefreshProgressHUD`.
+  - Wired `GI_DreamGameInstance.MarkRoomCompleted` (`Pub`, `HouseParty`, `FamilyLunch`, `Courtyard`) and `RefreshProgressHUD` into all four room completion handlers (`HandlePubMapRegion`, `HandlePartyAction`, `HandleFamilyAction`, `HandleCourtyardAction`), updating `MPC_GlobeWorld.SpectrumBlend` (`0.25 -> 0.50 -> 0.75 -> 1.00`) as memories complete.
+  - Built `/Game/UI/WBP_EndingReflectionUI` with a three-stage flow auto-triggered on returning to `L_GlobeHub` once all 4 memories are complete: (1) Closing Reflection quote (*"Mixed-race people navigate these interactions every day."*) and `{NAME}` narrative synthesis, (2) 3-question post-play evaluation survey grounded in the GDD (Procedural Rhetoric/Mechanical Frustration, Protagonist-Proxy Embodied Empathy, and Everyday Awareness), and (3) Survey Summary with `KEEP EXPLORING THE GLOBE` and `RETURN TO MAIN MENU`.
+  - Added `bEndingShown`, `SurveyA1`, `SurveyA2`, `SurveyA3`, and `RecordSurveyAnswer` to `GI_DreamGameInstance`, plus `OpenEndingReflection` and `HandleEndingAction` on `BP_DreamPlayer`.
+- **Map Cleanup (`/Game/Maps/`)**:
+  - Removed unused legacy draft maps `/Game/Maps/L_Room_Autograph` and `/Game/Maps/L_Room_Classroom` (both verified zero referencers), leaving strictly the 6 active project maps (`L_MainMenu`, `L_GlobeHub`, `L_Room_Pub`, `L_Room_HouseParty`, `L_Room_FamilyLunch`, `L_Room_Courtyard`).
+
 ## [0.16.0] - 2026-12-06
 ### Added
 - **Playable Level 4: *The Sunlit Courtyard* (`/Game/Maps/L_Room_Courtyard`)**:
