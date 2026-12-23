@@ -8,7 +8,6 @@
 
 ## Project Architecture (Modular Foundation)
 
-* **Dual-MCP Port Setup:** Runs on `http://127.0.0.1:8001/mcp` (`unreal-mcp-59`) so it can operate alongside other Unreal Engine sessions on port `8000`.
 * **`Content/Shaders/`:** `MPC_GlobeWorld`, `MF_CurvedWorld` (quadratic `-Z` World Position Offset based on horizontal distance from the player/camera), and `M_StylisedBase` so all imported CC0 low-poly props bend with the Earth hub and flatten automatically inside rooms (`CurvatureStrength` `1.0 -> 0.0`).
 * **`Content/Core/`:**
   * `ST_AvatarConfig` & `GI_DreamGameInstance`: Persists future Character Creator choices (`SkinToneIndex`, `HairMesh`, `ShirtColour`) and room completion progress across levels.
